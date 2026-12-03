@@ -11672,5 +11672,31 @@
     "start_date_local": "2026-11-30T19:25:58Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 19921.7,
+    "elevation_gain": 32.0,
+    "id": "21209129343",
+    "moving_time": 2240.0,
+    "name": "Zwiftmas - Tempus Fugit in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T19:33:19Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 6085.8,
+    "elevation_gain": 25.0,
+    "id": "21209211180",
+    "moving_time": 675.0,
+    "name": "Zwiftmas - Classique in London",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T20:10:51Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
