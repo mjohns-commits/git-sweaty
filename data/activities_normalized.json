@@ -11737,5 +11737,44 @@
     "start_date_local": "2026-12-07T19:34:15Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 1005.8,
+    "elevation_gain": 0.0,
+    "id": "21280801639",
+    "moving_time": 932.0,
+    "name": "Evening Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-08T19:57:05Z",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 9300.5,
+    "elevation_gain": 77.0,
+    "id": "21290293576",
+    "moving_time": 1176.0,
+    "name": "Zwiftmas - Innsbruckring in Innsbruck",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-09T15:34:54Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 10415.2,
+    "elevation_gain": 60.0,
+    "id": "21290474851",
+    "moving_time": 1220.0,
+    "name": "Zwiftmas - Lutece Express in Paris",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-09T15:54:42Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
