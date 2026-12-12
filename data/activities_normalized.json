@@ -11776,5 +11776,31 @@
     "start_date_local": "2026-12-09T15:54:42Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 12939.3,
+    "elevation_gain": 48.0,
+    "id": "21314209547",
+    "moving_time": 1673.0,
+    "name": "Zwiftmas - Beach Island Loop in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-11T19:32:20Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 12578.3,
+    "elevation_gain": 55.0,
+    "id": "21314367941",
+    "moving_time": 1447.0,
+    "name": "Zwiftmas - Greater London Flat in London",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-11T20:00:36Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
