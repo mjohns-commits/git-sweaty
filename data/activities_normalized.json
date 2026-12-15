@@ -11815,5 +11815,18 @@
     "start_date_local": "2026-12-13T19:19:48Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 1280.2,
+    "elevation_gain": 0.0,
+    "id": "21349131534",
+    "moving_time": 1250.0,
+    "name": "Evening Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-14T20:07:14Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
