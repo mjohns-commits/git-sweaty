@@ -8189,6 +8189,15 @@
       "type": "Swim",
       "url": "https://www.strava.com/activities/21349131534",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 19,
+      "name": "Zwift - Three Village Loop in Makuri Islands",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21372484875",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -14907,6 +14916,15 @@
           "distance": 13316.2,
           "elevation_gain": 211.0,
           "moving_time": 1768.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21372484875"
+          ],
+          "count": 1,
+          "distance": 10861.3,
+          "elevation_gain": 92.0,
+          "moving_time": 1579.0
         }
       },
       "Walk": {
@@ -15713,7 +15731,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:29:48.782233+00:00",
+  "generated_at": "2026-12-17T19:30:36.957393+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/37571259",
   "repo": "mjohns-commits/git-sweaty",
