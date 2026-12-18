@@ -11835,11 +11835,24 @@
     "elevation_gain": 92.0,
     "id": "21372484875",
     "moving_time": 1579.0,
-    "name": "Zwift - Three Village Loop in Makuri Islands",
+    "name": "Zwiftmas - Three Village Loop in Makuri Islands",
     "raw_activity_type": "VirtualRide",
     "raw_type": "VirtualRide",
     "start_date_local": "2026-12-16T19:19:07Z",
     "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 1325.9,
+    "elevation_gain": 0.0,
+    "id": "21383902281",
+    "moving_time": 1243.0,
+    "name": "Evening Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-17T20:19:32Z",
+    "type": "Swim",
     "year": 2026
   }
 ]
