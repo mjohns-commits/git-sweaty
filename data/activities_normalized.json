@@ -11854,5 +11854,31 @@
     "start_date_local": "2026-12-17T20:19:32Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 16555.8,
+    "elevation_gain": 160.0,
+    "id": "21400930981",
+    "moving_time": 2108.0,
+    "name": "Zwiftmas - Richmond Circuit in Richmond",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T11:13:32Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 12970.2,
+    "elevation_gain": 73.0,
+    "id": "21401190164",
+    "moving_time": 1520.0,
+    "name": "Zwiftmas - Croissant in France",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T11:49:12Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
